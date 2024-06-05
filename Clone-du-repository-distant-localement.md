@@ -1,5 +1,3 @@
-# TUTO 
-
 ## Dans GitHub
 
 * créer le repository sur GitHub
