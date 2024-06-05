@@ -1,5 +1,3 @@
-Welcome to the PythonTraining wiki!
-
 
 # Tuto: Création d'un projet dans VSCode
 
