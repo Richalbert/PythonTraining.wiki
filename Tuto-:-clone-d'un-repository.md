@@ -1,10 +1,10 @@
 # TUTO : cloner en local le repository distant
 
 
-## Dans GiHub
+## Dans GitHub
 
-* creer le repository sur GitHub
-* recuperer le lien git 
+* créer le repository sur GitHub
+* copier le lien git 
 
 ## En local, sur le Bureau par exemple
 
