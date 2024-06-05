@@ -14,3 +14,7 @@
 ![image](https://github.com/Richalbert/PythonTraining/assets/40654401/3d01341b-c341-4a19-9e4e-e0f0b6ec75e9)
 
 
+# Lancer VSCode
+
+`cd PythonTraining`
+`code .`
