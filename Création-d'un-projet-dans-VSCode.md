@@ -1,5 +1,5 @@
 
-# Tuto: Création d'un projet dans VSCode
+# Tuto
 
 1. Sur le Bureau créer un repertoire
 `mkdir DataScientist`
