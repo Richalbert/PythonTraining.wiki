@@ -18,5 +18,4 @@
 
 `cd PythonTraining`
 
-
 `code .`
