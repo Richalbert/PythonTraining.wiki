@@ -6,7 +6,7 @@ Welcome to the PythonTraining wiki!
 1. Sur le Bureau créer un repertoire
 `mkdir DataScientist`
 
-2. Ouvrir ce dossier a l'aide de l'explorateur Windows, cliquez dans la bar de recherche, écrire cmd
+2. Ouvrir ce dossier a l'aide de l'explorateur Windows, cliquez dans la barre de recherche, écrire **cmd**
 
 ![image](https://github.com/Richalbert/PythonTraining/assets/40654401/79ae9d79-584c-47fe-a4e9-eeb988b63b47)
 
