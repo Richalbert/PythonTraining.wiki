@@ -4,20 +4,20 @@ Resume des commandes
 
 1. cloner un projet git (et se deplacer dedans)
 
-`git@github.com:Richalbert/PythonTraining.git`
+> `git@github.com:Richalbert/PythonTraining.git`
 
-`cd PythonTraining`
+> `cd PythonTraining`
 
 
 2. creer un environnement virtuel (et l'activer)
 
-`python -m venv .venv`
+> `python -m venv .venv`
 
-`.venv\Scripts\activate.bat`
+> `.venv\Scripts\activate.bat`
 
 
 3. lancer VSCode
 
-`code .`
+> `code .`
 
 
