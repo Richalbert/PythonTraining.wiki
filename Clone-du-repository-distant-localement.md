@@ -1,5 +1,4 @@
-# TUTO : cloner en local le repository distant
-
+# TUTO 
 
 ## Dans GitHub
 
