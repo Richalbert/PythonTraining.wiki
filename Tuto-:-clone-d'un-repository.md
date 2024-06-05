@@ -5,6 +5,8 @@
 
 * créer le repository sur GitHub
 * copier le lien git 
+![image](https://github.com/Richalbert/PythonTraining/assets/40654401/32cc15de-da28-4ad1-a3ec-9396b5b99dc7)
+
 
 ## En local, sur le Bureau par exemple
 
