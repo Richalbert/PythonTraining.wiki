@@ -1,15 +1,15 @@
 # Welcome to the PythonTraining wiki!
 
-Resume des commandes 
+Résumé des commandes 
 
-## 1. cloner un projet git (et se deplacer dedans)
+## 1. cloner un projet git (et se déplacer dedans)
 
 `git@github.com:Richalbert/PythonTraining.git`
 
 `cd PythonTraining`
 
 
-## 2. creer un environnement virtuel (et l'activer)
+## 2. créer un environnement virtuel (et l'activer)
 
 `python -m venv .venv`
 
@@ -18,6 +18,9 @@ Resume des commandes
 
 ## 3. lancer VSCode
 
-> `code .`
+`code .`
 
+Ce qui donne
+
+![image](https://github.com/Richalbert/PythonTraining/assets/40654401/1edaf5a5-10a3-462f-9818-a6eb381f09c0)
 
